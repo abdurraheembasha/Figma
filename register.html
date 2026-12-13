@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register — DevSummit 2026</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="brand" href="index.html">
+      <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <rect width="32" height="32" rx="8" fill="#4F46E5"></rect>
+        <path d="M10 16L14.5 20.5L22 11.5" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+      </svg>
+      <span class="brand-title">DevSummit 2026</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary Navigation">
+      <a class="active" href="index.html">Overview</a>
+      <a href="index.html#highlights">Speakers</a>
+      <a href="index.html#tiers">Schedule</a>
+      <a class="btn btn-primary" href="register.html">Register</a>
+    </nav>
+  </header>
+
+  <main class="reg-container">
+    <form class="form-card" action="confirmation.html" method="get">
+      <h1>Event Registration</h1>
+      <p class="form-subtitle">Complete your attendee details to reserve your seat at DevSummit 2026.</p>
+
+      <div class="field-group">
+        <label for="full-name">Full Name</label>
+        <input id="full-name" name="name" type="text" value="Abdur Raheem" required>
+      </div>
+
+      <div class="field-group">
+        <label for="email">Email Address</label>
+        <input id="email" name="email" type="email" value="abdurraheem@example.com" required>
+      </div>
+
+      <div class="field-group">
+        <label for="org">Organization / University</label>
+        <input id="org" name="organization" type="text" placeholder="Enter your company or college">
+      </div>
+
+      <div class="field-group">
+        <label for="phone">Phone Number</label>
+        <input id="phone" name="phone" type="tel" placeholder="+1 (555) 234-5678">
+      </div>
+
+      <div class="field-group">
+        <label for="tier">Ticket Tier</label>
+        <select id="tier" name="tier">
+          <option value="pro" selected>Pro Pass — $149.00</option>
+          <option value="community">Community Pass — Free</option>
+          <option value="team">Team Pass (4x) — $399.00</option>
+        </select>
+      </div>
+
+      <div class="field-group">
+        <label for="track">Primary Workshop Track</label>
+        <select id="track" name="track">
+          <option value="ai-web" selected>AI &amp; Full-Stack Web Engineering</option>
+          <option value="design-systems">Design Systems &amp; Figma</option>
+          <option value="cloud">Cloud &amp; Edge Infrastructure</option>
+        </select>
+      </div>
+
+      <label class="checkbox-row">
+        <input type="checkbox" checked required>
+        <span>I agree to the DevSummit Code of Conduct and Privacy Policy</span>
+      </label>
+
+      <div class="form-actions">
+        <button class="btn btn-primary" type="submit">Complete Registration</button>
+        <a class="btn btn-subtle" href="index.html">← Back to Event</a>
+      </div>
+    </form>
+
+    <aside class="summary-card" aria-label="Order Summary">
+      <h2>Order Summary</h2>
+      <p class="summary-meta">DevSummit 2026 · Oct 15–17, 2026<br>Moscone West, San Francisco</p>
+      <div class="divider"></div>
+      <div class="summary-row">
+        <span>1 × Pro Pass</span>
+        <strong>$149.00</strong>
+      </div>
+      <div class="summary-row">
+        <span>Platform Fee</span>
+        <span>$0.00</span>
+      </div>
+      <div class="summary-total">
+        <span>Total Due</span>
+        <span class="amount">$149.00</span>
+      </div>
+    </aside>
+  </main>
+</body>
+</html>
